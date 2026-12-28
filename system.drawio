@@ -1,0 +1,16 @@
+<mxfile host="app.diagrams.net"><diagram name="System"><mxGraphModel dx="1200" dy="760" grid="1" gridSize="10" page="1" pageWidth="1200" pageHeight="760"><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="2" value="Браузер&#xa;Недоверенный ввод" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#334155;fontSize=16" vertex="1" parent="1"><mxGeometry x="65" y="165" width="190" height="100" as="geometry"/></mxCell>
+<mxCell id="3" value="API&#xa;Маршруты / контракты" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#334155;fontSize=16" vertex="1" parent="1"><mxGeometry x="345" y="165" width="190" height="100" as="geometry"/></mxCell>
+<mxCell id="4" value="Приложение&#xa;Middleware / обработчики" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#334155;fontSize=16" vertex="1" parent="1"><mxGeometry x="625" y="165" width="220" height="100" as="geometry"/></mxCell>
+<mxCell id="5" value="База отчётов&#xa;owner / group" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#334155" vertex="1" parent="1"><mxGeometry x="950" y="125" width="180" height="90" as="geometry"/></mxCell>
+<mxCell id="6" value="Файловое хранилище" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#334155" vertex="1" parent="1"><mxGeometry x="950" y="280" width="180" height="90" as="geometry"/></mxCell>
+<mxCell id="7" value="Журнал событий&#xa;request_id / action" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#334155" vertex="1" parent="1"><mxGeometry x="625" y="395" width="220" height="90" as="geometry"/></mxCell>
+<mxCell id="8" value="Резервная копия&#xa;Восстановление не подтверждено" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#334155" vertex="1" parent="1"><mxGeometry x="345" y="395" width="190" height="90" as="geometry"/></mxCell>
+<mxCell id="9" value="Запрос" style="endArrow=block;html=1;strokeWidth=2" edge="1" parent="1" source="2" target="3"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="10" value="Серверная обработка" style="endArrow=block;html=1;strokeWidth=2" edge="1" parent="1" source="3" target="4"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="11" style="endArrow=block;html=1;strokeWidth=2" edge="1" parent="1" source="4" target="5"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="12" style="endArrow=block;html=1;strokeWidth=2" edge="1" parent="1" source="4" target="6"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="13" style="endArrow=block;html=1;strokeWidth=2" edge="1" parent="1" source="4" target="7"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="14" style="endArrow=block;html=1;strokeWidth=2" edge="1" parent="1" source="7" target="8"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="15" value="Контрольные точки: ввод недоверенный; проверка сессии не заменяет объектную авторизацию; право проверяется до чтения, изменения и выдачи файла; журналы не содержат секретов." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;fontSize=14" vertex="1" parent="1"><mxGeometry x="65" y="535" width="1065" height="130" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>
