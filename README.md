@@ -13,6 +13,6 @@
 
 ## Состав
 - [report.md](report.md) — отчёт.
-- [diagrams/system.drawio](diagrams/system.drawio) — редактируемая схема.
-- [diagrams/system.svg](diagrams/system.svg) — изображение схемы.
+- [system.drawio](system.drawio) — редактируемая схема.
+- [system.svg](system.svg) — изображение схемы.
 - [evidence-index.md](evidence-index.md) — индекс E1–E5.
